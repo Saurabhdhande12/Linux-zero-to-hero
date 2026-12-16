@@ -1,7 +1,6 @@
-import psutil
+print("Linux Monitoring Script")
 
-print("CPU Usage")
-print(psutil.cpu_percent())
+import platform
 
-print("\nMemory Usage")
-print(psutil.virtual_memory())
+print(platform.system())
+print(platform.release())
